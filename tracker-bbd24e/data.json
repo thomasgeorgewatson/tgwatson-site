@@ -1,12 +1,72 @@
 {
-  "updated": "2026-12-16 12:14 UTC",
+  "updated": "2026-12-16 15:24 UTC",
   "counts": {
-    "upcoming": 5,
+    "upcoming": 8,
     "pending_tbd": 55,
     "effective": 64,
     "dropped": 29
   },
   "records": [
+    {
+      "accession": "wire:prn:wf-holding-limited-announces-share-consolidation-302969162",
+      "ticker": "WFF",
+      "score": "MED",
+      "ratio_raw": "1-for-10",
+      "ratio": "1:10",
+      "effective_date": "2026-12-18",
+      "eff_iso": "2026-12-18",
+      "days_to_eff": 2,
+      "treatment": "round_up",
+      "transfer_agent": "VStock",
+      "edgar_url": "https://www.prnewswire.com/news-releases/wf-holding-limited-announces-share-consolidation-302969162.html",
+      "sent_at": "2026-12-16T10:23:15.756890-05:00",
+      "sent_date": "2026-12-16",
+      "current_price": 0.0439,
+      "price_asof": "2026-12-16T15:24:03.671515+00:00",
+      "status": "upcoming",
+      "post_split": "$0.44",
+      "price_str": "$0.04"
+    },
+    {
+      "accession": "wire:gnw:zeta-network-group-announces-reverse-share-split-3422610",
+      "ticker": "ZNB",
+      "score": "MED",
+      "ratio_raw": "1-for-8",
+      "ratio": "1:8",
+      "effective_date": "2026-12-18",
+      "eff_iso": "2026-12-18",
+      "days_to_eff": 2,
+      "treatment": "round_up",
+      "transfer_agent": "",
+      "edgar_url": "https://www.globenewswire.com/news-release/2026/12/16/3422610/0/en/zeta-network-group-announces-reverse-share-split.html",
+      "sent_at": "2026-12-16T10:23:15.583430-05:00",
+      "sent_date": "2026-12-16",
+      "current_price": 0.1485,
+      "price_asof": "2026-12-16T15:24:03.772581+00:00",
+      "status": "upcoming",
+      "post_split": "$1.19",
+      "price_str": "$0.15"
+    },
+    {
+      "accession": "0001213900-26-129929",
+      "ticker": "ZYN",
+      "score": "MED",
+      "ratio_raw": "1-for-12",
+      "ratio": "1:12",
+      "effective_date": "2026-12-18",
+      "eff_iso": "2026-12-18",
+      "days_to_eff": 2,
+      "treatment": "round_up",
+      "transfer_agent": "",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/2016337/000121390026129929/",
+      "sent_at": "2026-12-16T10:23:15.408059-05:00",
+      "sent_date": "2026-12-16",
+      "current_price": 0.2357,
+      "price_asof": "2026-12-16T15:24:03.873596+00:00",
+      "status": "upcoming",
+      "post_split": "$2.83",
+      "price_str": "$0.24"
+    },
     {
       "accession": "0001437749-26-039889",
       "ticker": "SRTM",
@@ -21,11 +81,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1879403/000143774926039889/",
       "sent_at": "2026-12-16T07:13:06.520835-05:00",
       "sent_date": "2026-12-16",
-      "current_price": 0.102,
-      "price_asof": "2026-12-16T12:13:57.440506+00:00",
+      "current_price": 0.084,
+      "price_asof": "2026-12-16T15:24:03.992215+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.20\u2013510.00",
-      "price_str": "$0.10"
+      "post_split": "$0.17\u2013420.00",
+      "price_str": "$0.08"
     },
     {
       "accession": "0001213900-26-129741",
@@ -41,11 +101,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1769768/000121390026129741/",
       "sent_at": "2026-12-16T07:13:05.821623-05:00",
       "sent_date": "2026-12-16",
-      "current_price": 0.95,
-      "price_asof": "2026-12-16T12:13:57.546324+00:00",
+      "current_price": 0.75,
+      "price_asof": "2026-12-16T15:24:04.103852+00:00",
       "status": "pending_tbd",
-      "post_split": "$19.00",
-      "price_str": "$0.95"
+      "post_split": "$15.00",
+      "price_str": "$0.75"
     },
     {
       "accession": "0001213900-26-129773",
@@ -61,11 +121,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2070954/000121390026129773/",
       "sent_at": "2026-12-16T07:13:05.119122-05:00",
       "sent_date": "2026-12-16",
-      "current_price": 0.563,
-      "price_asof": "2026-12-16T12:13:57.647882+00:00",
+      "current_price": 0.3011,
+      "price_asof": "2026-12-16T15:24:04.291278+00:00",
       "status": "pending_tbd",
-      "post_split": "$11.26",
-      "price_str": "$0.56"
+      "post_split": "$6.02",
+      "price_str": "$0.30"
     },
     {
       "accession": "0001493152-26-056870",
@@ -81,10 +141,10 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1397183/000149315226056870/",
       "sent_at": "2026-12-16T07:13:04.553042-05:00",
       "sent_date": "2026-12-16",
-      "current_price": 0.18,
-      "price_asof": "2026-12-16T12:13:57.758009+00:00",
+      "current_price": 0.1761,
+      "price_asof": "2026-12-16T15:24:04.423938+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.72\u20133.60",
+      "post_split": "$0.70\u20133.52",
       "price_str": "$0.18"
     },
     {
@@ -101,11 +161,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1957413/000149315226056848/",
       "sent_at": "2026-12-16T07:13:03.655886-05:00",
       "sent_date": "2026-12-16",
-      "current_price": 0.17,
-      "price_asof": "2026-12-16T12:13:57.863987+00:00",
+      "current_price": 0.1432,
+      "price_asof": "2026-12-16T15:24:04.542684+00:00",
       "status": "upcoming",
-      "post_split": "$0.85",
-      "price_str": "$0.17"
+      "post_split": "$0.72",
+      "price_str": "$0.14"
     },
     {
       "accession": "0001213900-26-129816",
@@ -121,11 +181,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129816/",
       "sent_at": "2026-12-16T07:13:02.997485-05:00",
       "sent_date": "2026-12-16",
-      "current_price": 0.107,
-      "price_asof": "2026-12-16T12:13:57.982766+00:00",
+      "current_price": 0.0846,
+      "price_asof": "2026-12-16T15:24:04.719319+00:00",
       "status": "upcoming",
-      "post_split": "$8.56",
-      "price_str": "$0.11"
+      "post_split": "$6.77",
+      "price_str": "$0.08"
     },
     {
       "accession": "0001213900-26-129455",
@@ -141,11 +201,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1938186/000121390026129455/",
       "sent_at": "2026-12-15T07:11:43.763427-05:00",
       "sent_date": "2026-12-15",
-      "current_price": 0.226,
-      "price_asof": "2026-12-16T12:13:58.085305+00:00",
+      "current_price": 0.1887,
+      "price_asof": "2026-12-16T15:24:04.834943+00:00",
       "status": "pending_tbd",
-      "post_split": "$2.26",
-      "price_str": "$0.23"
+      "post_split": "$1.89",
+      "price_str": "$0.19"
     },
     {
       "accession": "0001493152-26-056458",
@@ -161,11 +221,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2044241/000149315226056458/",
       "sent_at": "2026-12-14T07:12:36.750227-05:00",
       "sent_date": "2026-12-14",
-      "current_price": 1.748,
-      "price_asof": "2026-12-16T12:13:58.186703+00:00",
+      "current_price": 1.84,
+      "price_asof": "2026-12-16T15:24:04.934254+00:00",
       "status": "pending_tbd",
-      "post_split": "$34.96",
-      "price_str": "$1.75"
+      "post_split": "$36.80",
+      "price_str": "$1.84"
     },
     {
       "accession": "0001493152-26-056567",
@@ -181,11 +241,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1321834/000149315226056567/",
       "sent_at": "2026-12-14T07:12:36.664607-05:00",
       "sent_date": "2026-12-14",
-      "current_price": 0.29,
-      "price_asof": "2026-12-16T12:13:58.382207+00:00",
+      "current_price": 0.2745,
+      "price_asof": "2026-12-16T15:24:05.052285+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.58\u201372.50",
-      "price_str": "$0.29"
+      "post_split": "$0.55\u201368.62",
+      "price_str": "$0.27"
     },
     {
       "accession": "0001493152-26-056578",
@@ -201,11 +261,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1881472/000149315226056578/",
       "sent_at": "2026-12-14T07:12:36.579258-05:00",
       "sent_date": "2026-12-14",
-      "current_price": 0.142,
-      "price_asof": "2026-12-16T12:13:58.495525+00:00",
+      "current_price": 0.1348,
+      "price_asof": "2026-12-16T15:24:05.243038+00:00",
       "status": "upcoming",
-      "post_split": "$14.20",
-      "price_str": "$0.14"
+      "post_split": "$13.48",
+      "price_str": "$0.13"
     },
     {
       "accession": "0001493152-26-056466",
@@ -221,11 +281,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1962011/000149315226056466/",
       "sent_at": "2026-12-14T07:12:36.491948-05:00",
       "sent_date": "2026-12-14",
-      "current_price": 0.247,
-      "price_asof": "2026-12-16T12:13:58.598196+00:00",
+      "current_price": 0.186,
+      "price_asof": "2026-12-16T15:24:05.349245+00:00",
       "status": "upcoming",
-      "post_split": "$2.47",
-      "price_str": "$0.25"
+      "post_split": "$1.86",
+      "price_str": "$0.19"
     },
     {
       "accession": "0001213900-26-128674",
@@ -241,11 +301,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026128674/",
       "sent_at": "2026-12-11T10:21:49.797784-05:00",
       "sent_date": "2026-12-11",
-      "current_price": 1.05,
-      "price_asof": "2026-12-16T12:13:58.702317+00:00",
+      "current_price": 0.9809,
+      "price_asof": "2026-12-16T15:24:05.457715+00:00",
       "status": "pending_tbd",
-      "post_split": "$2.10\u201321.00",
-      "price_str": "$1.05"
+      "post_split": "$1.96\u201319.62",
+      "price_str": "$0.98"
     },
     {
       "accession": "eca:nasdaq:2026-925",
@@ -421,11 +481,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2026353/000149315226055889/",
       "sent_at": "2026-12-09T07:11:41.037081-05:00",
       "sent_date": "2026-12-09",
-      "current_price": 1.13,
-      "price_asof": "2026-12-16T12:13:58.808854+00:00",
+      "current_price": 1.11,
+      "price_asof": "2026-12-16T15:24:05.573732+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$1.13"
+      "price_str": "$1.11"
     },
     {
       "accession": "0001213900-26-127837",
@@ -481,11 +541,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1983324/000149315226055779/",
       "sent_at": "2026-12-08T10:21:21.599877-05:00",
       "sent_date": "2026-12-08",
-      "current_price": 0.173,
-      "price_asof": "2026-12-16T12:13:58.909381+00:00",
+      "current_price": 0.2041,
+      "price_asof": "2026-12-16T15:24:05.766627+00:00",
       "status": "pending_tbd",
-      "post_split": "$2.59",
-      "price_str": "$0.17"
+      "post_split": "$3.06",
+      "price_str": "$0.20"
     },
     {
       "accession": "0001493152-26-055740",
@@ -501,11 +561,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1957001/000149315226055740/",
       "sent_at": "2026-12-08T07:11:31.477177-05:00",
       "sent_date": "2026-12-08",
-      "current_price": 1.02,
-      "price_asof": "2026-12-16T12:13:59.041182+00:00",
+      "current_price": 0.965,
+      "price_asof": "2026-12-16T15:24:05.875399+00:00",
       "status": "pending_tbd",
-      "post_split": "$6.12",
-      "price_str": "$1.02"
+      "post_split": "$5.79",
+      "price_str": "$0.96"
     },
     {
       "accession": "0001213900-26-127287",
@@ -521,11 +581,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1776067/000121390026127287/",
       "sent_at": "2026-12-08T07:11:31.391636-05:00",
       "sent_date": "2026-12-08",
-      "current_price": 1.33,
-      "price_asof": "2026-12-16T12:13:59.161989+00:00",
+      "current_price": 1.3,
+      "price_asof": "2026-12-16T15:24:06.066163+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$1.33"
+      "price_str": "$1.30"
     },
     {
       "accession": "0001213900-26-127275",
@@ -541,11 +601,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1769731/000121390026127275/",
       "sent_at": "2026-12-08T07:11:31.305052-05:00",
       "sent_date": "2026-12-08",
-      "current_price": 0.692,
-      "price_asof": "2026-12-16T12:13:59.333506+00:00",
+      "current_price": 0.6583,
+      "price_asof": "2026-12-16T15:24:06.181996+00:00",
       "status": "pending_tbd",
-      "post_split": "$10.38",
-      "price_str": "$0.69"
+      "post_split": "$9.87",
+      "price_str": "$0.66"
     },
     {
       "accession": "0001213900-26-127276",
@@ -561,11 +621,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1769731/000121390026127276/",
       "sent_at": "2026-12-08T07:11:31.219807-05:00",
       "sent_date": "2026-12-08",
-      "current_price": 11.0,
-      "price_asof": "2026-12-16T12:13:59.455994+00:00",
+      "current_price": 10.81,
+      "price_asof": "2026-12-16T15:24:06.305823+00:00",
       "status": "pending_tbd",
-      "post_split": "$165.00",
-      "price_str": "$11.00"
+      "post_split": "$162.15",
+      "price_str": "$10.81"
     },
     {
       "accession": "0001493152-26-055736",
@@ -721,11 +781,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026126050/",
       "sent_at": "2026-12-03T07:14:09.518339-05:00",
       "sent_date": "2026-12-03",
-      "current_price": 1.54,
-      "price_asof": "2026-12-16T12:13:59.560915+00:00",
+      "current_price": 1.375,
+      "price_asof": "2026-12-16T15:24:06.407233+00:00",
       "status": "pending_tbd",
-      "post_split": "$3.08\u201346.20",
-      "price_str": "$1.54"
+      "post_split": "$2.75\u201341.25",
+      "price_str": "$1.38"
     },
     {
       "accession": "0001193125-26-485610",
@@ -741,11 +801,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1651721/000119312526485610/",
       "sent_at": "2026-12-03T07:11:30.933576-05:00",
       "sent_date": "2026-12-03",
-      "current_price": 0.164,
-      "price_asof": "2026-12-16T12:13:59.665920+00:00",
+      "current_price": 0.1721,
+      "price_asof": "2026-12-16T15:24:06.529866+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$0.16"
+      "price_str": "$0.17"
     },
     {
       "accession": "0001731122-26-001510",
@@ -781,10 +841,10 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1982444/000110465926133622/",
       "sent_at": "2026-12-02T10:21:12.516528-05:00",
       "sent_date": "2026-12-02",
-      "current_price": 0.098,
-      "price_asof": "2026-12-16T12:13:59.856971+00:00",
+      "current_price": 0.0993,
+      "price_asof": "2026-12-16T15:24:06.625864+00:00",
       "status": "pending_tbd",
-      "post_split": "$4.90",
+      "post_split": "$4.96",
       "price_str": "$0.10"
     },
     {
@@ -801,11 +861,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1627282/000121390026125527/",
       "sent_at": "2026-12-02T07:12:48.705694-05:00",
       "sent_date": "2026-12-02",
-      "current_price": 0.26,
-      "price_asof": "2026-12-16T12:13:59.964923+00:00",
+      "current_price": 0.2824,
+      "price_asof": "2026-12-16T15:24:06.817887+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.52",
-      "price_str": "$0.26"
+      "post_split": "$0.56",
+      "price_str": "$0.28"
     },
     {
       "accession": "0001213900-26-125486",
@@ -901,11 +961,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1938534/000149315226054672/",
       "sent_at": "2026-12-01T07:13:22.858982-05:00",
       "sent_date": "2026-12-01",
-      "current_price": 1.46,
-      "price_asof": "2026-12-16T12:14:00.070133+00:00",
+      "current_price": 1.3999,
+      "price_asof": "2026-12-16T15:24:06.922149+00:00",
       "status": "pending_tbd",
-      "post_split": "$29.20",
-      "price_str": "$1.46"
+      "post_split": "$28.00",
+      "price_str": "$1.40"
     },
     {
       "accession": "0001493152-26-054516",
@@ -921,11 +981,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1517681/000149315226054516/",
       "sent_at": "2026-12-01T07:13:22.681729-05:00",
       "sent_date": "2026-12-01",
-      "current_price": 1.8693,
-      "price_asof": "2026-12-16T12:14:00.177540+00:00",
+      "current_price": 3.7628,
+      "price_asof": "2026-12-16T15:24:07.032270+00:00",
       "status": "pending_tbd",
-      "post_split": "$18.69\u2013186.93",
-      "price_str": "$1.87"
+      "post_split": "$37.63\u2013376.28",
+      "price_str": "$3.76"
     },
     {
       "accession": "0001493152-26-054750",
@@ -981,11 +1041,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2058584/000149315226054513/",
       "sent_at": "2026-11-30T07:11:55.628477-05:00",
       "sent_date": "2026-11-30",
-      "current_price": 0.97,
-      "price_asof": "2026-12-16T12:14:00.284919+00:00",
+      "current_price": 0.9989,
+      "price_asof": "2026-12-16T15:24:07.142598+00:00",
       "status": "pending_tbd",
-      "post_split": "$4.85",
-      "price_str": "$0.97"
+      "post_split": "$4.99",
+      "price_str": "$1.00"
     },
     {
       "accession": "0001213900-26-124562",
@@ -1001,11 +1061,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026124562/",
       "sent_at": "2026-11-30T07:11:55.543169-05:00",
       "sent_date": "2026-11-30",
-      "current_price": 0.34,
-      "price_asof": "2026-12-16T12:14:00.473839+00:00",
+      "current_price": 0.2311,
+      "price_asof": "2026-12-16T15:24:07.246181+00:00",
       "status": "pending_tbd",
-      "post_split": "$1.70\u201310.20",
-      "price_str": "$0.34"
+      "post_split": "$1.16\u20136.93",
+      "price_str": "$0.23"
     },
     {
       "accession": "wire:gnw:60-degrees-reverse-split-20261127",
@@ -1061,11 +1121,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1546296/000143774926038350/",
       "sent_at": "2026-11-27T10:21:38.835194-05:00",
       "sent_date": "2026-11-27",
-      "current_price": 0.65,
-      "price_asof": "2026-12-16T12:14:00.576400+00:00",
+      "current_price": 0.6901,
+      "price_asof": "2026-12-16T15:24:07.431615+00:00",
       "status": "pending_tbd",
-      "post_split": "$1.30\u20130.65",
-      "price_str": "$0.65"
+      "post_split": "$1.38\u20130.69",
+      "price_str": "$0.69"
     },
     {
       "accession": "0001493152-26-054325",
@@ -1082,7 +1142,7 @@
       "sent_at": "2026-11-27T07:10:39.608126-05:00",
       "sent_date": "2026-11-27",
       "current_price": 0.001,
-      "price_asof": "2026-12-16T12:14:00.681544+00:00",
+      "price_asof": "2026-12-16T15:24:07.560212+00:00",
       "status": "pending_tbd",
       "post_split": "$0.10",
       "price_str": "$0.00"
@@ -1101,10 +1161,10 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1963088/000149315226054308/",
       "sent_at": "2026-11-26T07:14:29.989162-05:00",
       "sent_date": "2026-11-26",
-      "current_price": 0.048,
-      "price_asof": "2026-12-16T12:14:00.783773+00:00",
+      "current_price": 0.0495,
+      "price_asof": "2026-12-16T15:24:07.657369+00:00",
       "status": "pending_tbd",
-      "post_split": "$2.40\u20139.60",
+      "post_split": "$2.48\u20139.90",
       "price_str": "$0.05"
     },
     {
@@ -1241,11 +1301,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026123705/",
       "sent_at": "2026-11-25T07:13:52.888347-05:00",
       "sent_date": "2026-11-25",
-      "current_price": 3.39,
-      "price_asof": "2026-12-16T12:14:00.903030+00:00",
+      "current_price": 3.17,
+      "price_asof": "2026-12-16T15:24:07.769748+00:00",
       "status": "pending_tbd",
-      "post_split": "$6.78\u201333.90",
-      "price_str": "$3.39"
+      "post_split": "$6.34\u201331.70",
+      "price_str": "$3.17"
     },
     {
       "accession": "0001104659-26-131689",
@@ -1261,11 +1321,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1410428/000110465926131689/",
       "sent_at": "2026-11-25T07:13:52.802019-05:00",
       "sent_date": "2026-11-25",
-      "current_price": 0.55,
-      "price_asof": "2026-12-16T12:14:01.018178+00:00",
+      "current_price": 0.532,
+      "price_asof": "2026-12-16T15:24:07.981100+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$0.55"
+      "price_str": "$0.53"
     },
     {
       "accession": "0001213900-26-123763",
@@ -1281,11 +1341,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1534154/000121390026123763/",
       "sent_at": "2026-11-25T07:13:52.716224-05:00",
       "sent_date": "2026-11-25",
-      "current_price": 0.425,
-      "price_asof": "2026-12-16T12:14:01.130272+00:00",
+      "current_price": 0.2863,
+      "price_asof": "2026-12-16T15:24:08.087845+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.85\u20138.50",
-      "price_str": "$0.42"
+      "post_split": "$0.57\u20135.73",
+      "price_str": "$0.29"
     },
     {
       "accession": "wire:prn:powerbank-20261125",
@@ -1361,11 +1421,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2018222/000149315226053947/",
       "sent_at": "2026-11-24T13:34:17.784130-05:00",
       "sent_date": "2026-11-24",
-      "current_price": 0.581,
-      "price_asof": "2026-12-16T12:14:01.237376+00:00",
+      "current_price": 0.4139,
+      "price_asof": "2026-12-16T15:24:08.189141+00:00",
       "status": "pending_tbd",
-      "post_split": "$11.62",
-      "price_str": "$0.58"
+      "post_split": "$8.28",
+      "price_str": "$0.41"
     },
     {
       "accession": "wire:gnw:inlif-limited-announces-1-for-16-share-consolidation-effective-november-27-2026",
@@ -1401,11 +1461,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1750593/000121390026123386/",
       "sent_at": "2026-11-24T10:24:15.457790-05:00",
       "sent_date": "2026-11-24",
-      "current_price": 0.479,
-      "price_asof": "2026-12-16T12:14:01.430743+00:00",
+      "current_price": 0.499,
+      "price_asof": "2026-12-16T15:24:08.388120+00:00",
       "status": "pending_tbd",
-      "post_split": "$4.79",
-      "price_str": "$0.48"
+      "post_split": "$4.99",
+      "price_str": "$0.50"
     },
     {
       "accession": "0001213900-26-123446",
@@ -1441,11 +1501,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2070534/000110465926131075/",
       "sent_at": "2026-11-24T07:11:36.398281-05:00",
       "sent_date": "2026-11-24",
-      "current_price": 0.381,
-      "price_asof": "2026-12-16T12:14:01.539840+00:00",
+      "current_price": 0.3601,
+      "price_asof": "2026-12-16T15:24:08.488450+00:00",
       "status": "pending_tbd",
-      "post_split": "$7.62",
-      "price_str": "$0.38"
+      "post_split": "$7.20",
+      "price_str": "$0.36"
     },
     {
       "accession": "0001213900-26-123165",
@@ -1462,7 +1522,7 @@
       "sent_at": "2026-11-24T07:11:36.314142-05:00",
       "sent_date": "2026-11-24",
       "current_price": 2.49,
-      "price_asof": "2026-12-16T12:14:01.647332+00:00",
+      "price_asof": "2026-12-16T15:24:08.588927+00:00",
       "status": "pending_tbd",
       "post_split": "$249.00",
       "price_str": "$2.49"
@@ -1601,10 +1661,10 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1682149/000110465926130178/",
       "sent_at": "2026-11-20T07:11:58.304365-05:00",
       "sent_date": "2026-11-20",
-      "current_price": 0.02,
-      "price_asof": "2026-12-16T12:14:01.754162+00:00",
+      "current_price": 0.0193,
+      "price_asof": "2026-12-16T15:24:08.693350+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.04\u201310.00",
+      "post_split": "$0.04\u20139.65",
       "price_str": "$0.02"
     },
     {
@@ -1782,7 +1842,7 @@
       "sent_at": "2026-11-18T07:12:14.851414-05:00",
       "sent_date": "2026-11-18",
       "current_price": 0.136,
-      "price_asof": "2026-12-16T12:14:01.950755+00:00",
+      "price_asof": "2026-12-16T15:24:08.799754+00:00",
       "status": "pending_tbd",
       "post_split": "$2.04",
       "price_str": "$0.14"
@@ -1801,11 +1861,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1966750/000121390026121434/",
       "sent_at": "2026-11-18T07:12:11.183882-05:00",
       "sent_date": "2026-11-18",
-      "current_price": 0.096,
-      "price_asof": "2026-12-16T12:14:02.064716+00:00",
+      "current_price": 0.1565,
+      "price_asof": "2026-12-16T15:24:08.914073+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$0.10"
+      "price_str": "$0.16"
     },
     {
       "accession": "0001193125-26-462019",
@@ -1821,11 +1881,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/813298/000119312526462019/dxlg-20261114.htm",
       "sent_at": "2026-11-17T10:24:27.455641-05:00",
       "sent_date": "2026-11-17",
-      "current_price": 0.39,
-      "price_asof": "2026-12-16T12:14:02.169130+00:00",
+      "current_price": 0.4299,
+      "price_asof": "2026-12-16T15:24:09.014768+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.78\u201311.70",
-      "price_str": "$0.39"
+      "post_split": "$0.86\u201312.90",
+      "price_str": "$0.43"
     },
     {
       "accession": "wire:stocktitan-rss:f9403976f6b7",
@@ -1881,11 +1941,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026119943/",
       "sent_at": "2026-11-16T11:38:07.753880-05:00",
       "sent_date": "2026-11-16",
-      "current_price": 0.004,
-      "price_asof": "2026-12-16T12:14:02.283623+00:00",
+      "current_price": 0.005,
+      "price_asof": "2026-12-16T15:24:09.123334+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.01\u20130.44",
-      "price_str": "$0.00"
+      "post_split": "$0.01\u20130.55",
+      "price_str": "$0.01"
     },
     {
       "accession": "0001213900-26-120074",
@@ -1901,11 +1961,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1936804/000121390026120074/",
       "sent_at": "2026-11-16T11:38:07.631827-05:00",
       "sent_date": "2026-11-16",
-      "current_price": 0.299,
-      "price_asof": "2026-12-16T12:14:02.388617+00:00",
+      "current_price": 0.3095,
+      "price_asof": "2026-12-16T15:24:09.227946+00:00",
       "status": "pending_tbd",
-      "post_split": "$5.98",
-      "price_str": "$0.30"
+      "post_split": "$6.19",
+      "price_str": "$0.31"
     },
     {
       "accession": "0001193125-26-460710",
@@ -2021,11 +2081,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226051410/",
       "sent_at": "2026-11-13T07:11:31.786970-05:00",
       "sent_date": "2026-11-13",
-      "current_price": 0.314,
-      "price_asof": "2026-12-16T12:14:02.572365+00:00",
+      "current_price": 0.2975,
+      "price_asof": "2026-12-16T15:24:09.336023+00:00",
       "status": "pending_tbd",
-      "post_split": "$3.14\u20139.42",
-      "price_str": "$0.31"
+      "post_split": "$2.97\u20138.92",
+      "price_str": "$0.30"
     },
     {
       "accession": "wire:gnw:tgl-1for24-20261112",
@@ -2121,11 +2181,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526005283/",
       "sent_at": "2026-11-11T07:11:40.126232-05:00",
       "sent_date": "2026-11-11",
-      "current_price": 0.98,
-      "price_asof": "2026-12-16T12:14:02.694061+00:00",
+      "current_price": 0.6362,
+      "price_asof": "2026-12-16T15:24:09.440923+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$0.98"
+      "price_str": "$0.64"
     },
     {
       "accession": "0001104659-26-125240",
@@ -2241,11 +2301,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026117638/",
       "sent_at": "2026-11-10T07:11:52.176012-05:00",
       "sent_date": "2026-11-10",
-      "current_price": 0.954,
-      "price_asof": "2026-12-16T12:14:02.800089+00:00",
+      "current_price": 0.8828,
+      "price_asof": "2026-12-16T15:24:09.544951+00:00",
       "status": "pending_tbd",
-      "post_split": "$1.91\u201395.40",
-      "price_str": "$0.95"
+      "post_split": "$1.77\u201388.28",
+      "price_str": "$0.88"
     },
     {
       "accession": "0001437749-26-035893",
@@ -2261,11 +2321,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1742927/000143774926035893/",
       "sent_at": "2026-11-10T07:11:52.091671-05:00",
       "sent_date": "2026-11-10",
-      "current_price": 0.26,
-      "price_asof": "2026-12-16T12:14:02.907216+00:00",
+      "current_price": 0.25,
+      "price_asof": "2026-12-16T15:24:09.655049+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.52\u201326.00",
-      "price_str": "$0.26"
+      "post_split": "$0.50\u201325.00",
+      "price_str": "$0.25"
     },
     {
       "accession": "wire:gnw:sos-1for20-20261109",
@@ -2401,11 +2461,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1114936/000147793226006627/",
       "sent_at": "2026-11-04T07:10:43.365402-05:00",
       "sent_date": "2026-11-04",
-      "current_price": 0.84,
-      "price_asof": "2026-12-16T12:14:03.095550+00:00",
+      "current_price": 0.9,
+      "price_asof": "2026-12-16T15:24:09.771504+00:00",
       "status": "pending_tbd",
-      "post_split": "$2.52\u20138.40",
-      "price_str": "$0.84"
+      "post_split": "$2.70\u20139.00",
+      "price_str": "$0.90"
     },
     {
       "accession": "0001074828-26-000047",
@@ -2421,11 +2481,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000047/usbcincdef14c2026.htm",
       "sent_at": "2026-11-03T21:48:59.954906-05:00",
       "sent_date": "2026-11-03",
-      "current_price": 0.36,
-      "price_asof": "2026-12-16T12:14:03.200548+00:00",
+      "current_price": 0.3454,
+      "price_asof": "2026-12-16T15:24:09.962246+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.72\u20131.80",
-      "price_str": "$0.36"
+      "post_split": "$0.69\u20131.73",
+      "price_str": "$0.35"
     },
     {
       "accession": "0001493152-26-049743",
@@ -2482,7 +2542,7 @@
       "sent_at": "2026-11-03T07:11:45.045428-05:00",
       "sent_date": "2026-11-03",
       "current_price": 0.0036,
-      "price_asof": "2026-12-16T12:14:03.304759+00:00",
+      "price_asof": "2026-12-16T15:24:10.082217+00:00",
       "status": "pending_tbd",
       "post_split": "$0.04\u20133.60",
       "price_str": "$0.00"
@@ -2501,11 +2561,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2075109/000121390026115017/",
       "sent_at": "2026-11-03T07:11:44.952248-05:00",
       "sent_date": "2026-11-03",
-      "current_price": 3.55,
-      "price_asof": "2026-12-16T12:14:03.420791+00:00",
+      "current_price": 3.59,
+      "price_asof": "2026-12-16T15:24:10.189367+00:00",
       "status": "pending_tbd",
-      "post_split": "$5.32\u20138.88",
-      "price_str": "$3.55"
+      "post_split": "$5.38\u20138.97",
+      "price_str": "$3.59"
     },
     {
       "accession": "0001493152-26-049568",
@@ -2521,11 +2581,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/2032545/000149315226049568/",
       "sent_at": "2026-11-02T10:21:45.040707-05:00",
       "sent_date": "2026-11-02",
-      "current_price": 0.231,
-      "price_asof": "2026-12-16T12:14:03.525783+00:00",
+      "current_price": 0.2534,
+      "price_asof": "2026-12-16T15:24:10.288925+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.46\u20134.62",
-      "price_str": "$0.23"
+      "post_split": "$0.51\u20135.07",
+      "price_str": "$0.25"
     },
     {
       "accession": "0001185185-26-005117",
@@ -2561,10 +2621,10 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1851491/000157587226000751/",
       "sent_at": "2026-11-02T07:10:53.533343-05:00",
       "sent_date": "2026-11-02",
-      "current_price": 0.13,
-      "price_asof": "2026-12-16T12:14:03.638761+00:00",
+      "current_price": 0.1289,
+      "price_asof": "2026-12-16T15:24:10.389118+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.26\u20132.60",
+      "post_split": "$0.26\u20132.58",
       "price_str": "$0.13"
     },
     {
@@ -2581,11 +2641,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1106644/000121390026114445/",
       "sent_at": "2026-11-02T07:10:53.449746-05:00",
       "sent_date": "2026-11-02",
-      "current_price": 0.44,
-      "price_asof": "2026-12-16T12:14:03.743175+00:00",
+      "current_price": 0.4899,
+      "price_asof": "2026-12-16T15:24:10.580472+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$0.44"
+      "price_str": "$0.49"
     },
     {
       "accession": "0001493152-26-049433",
@@ -2641,11 +2701,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1442620/000110465926120073/",
       "sent_at": "2026-10-29T13:32:25.232700-04:00",
       "sent_date": "2026-10-29",
-      "current_price": 0.96,
-      "price_asof": "2026-12-16T12:14:03.852638+00:00",
+      "current_price": 0.9,
+      "price_asof": "2026-12-16T15:24:10.691532+00:00",
       "status": "pending_tbd",
       "post_split": "\u2014",
-      "price_str": "$0.96"
+      "price_str": "$0.90"
     },
     {
       "accession": "wire:prn:reto-eco-solutions-inc-announces-share-consolidation-302923193",
@@ -2686,26 +2746,6 @@
       "status": "aged",
       "post_split": "$5.64",
       "price_str": "$0.19"
-    },
-    {
-      "accession": "eca:nasdaq:2026-773",
-      "ticker": "WFF",
-      "score": "MED",
-      "ratio_raw": "1-for-25",
-      "ratio": "1:25",
-      "effective_date": "2026-10-30",
-      "eff_iso": "2026-10-30",
-      "days_to_eff": -47,
-      "treatment": "round_up",
-      "transfer_agent": "",
-      "edgar_url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2026-773",
-      "sent_at": "2026-10-28T18:27:04.506691-04:00",
-      "sent_date": "2026-10-28",
-      "current_price": 0.0653,
-      "price_asof": "2026-10-29T17:33:01.081691+00:00",
-      "status": "aged",
-      "post_split": "$1.63",
-      "price_str": "$0.07"
     },
     {
       "accession": "wire:stocktitan-rss:d6ae2e80b71e",
@@ -2781,11 +2821,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/746210/000143774926033416/",
       "sent_at": "2026-10-26T07:11:35.278372-04:00",
       "sent_date": "2026-10-26",
-      "current_price": 0.95,
-      "price_asof": "2026-12-16T12:14:03.958529+00:00",
+      "current_price": 0.92,
+      "price_asof": "2026-12-16T15:24:10.797697+00:00",
       "status": "pending_tbd",
-      "post_split": "$1.90\u20139.50",
-      "price_str": "$0.95"
+      "post_split": "$1.84\u20139.20",
+      "price_str": "$0.92"
     },
     {
       "accession": "0001213900-26-112092",
@@ -2801,11 +2841,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1959994/000121390026112092/0001213900-26-112092-index.htm",
       "sent_at": "2026-10-24T21:48:48.579651-04:00",
       "sent_date": "2026-10-24",
-      "current_price": 0.14,
-      "price_asof": "2026-12-16T12:14:04.145782+00:00",
+      "current_price": 0.0196,
+      "price_asof": "2026-12-16T15:24:10.901459+00:00",
       "status": "pending_tbd",
-      "post_split": "$11.20",
-      "price_str": "$0.14"
+      "post_split": "$1.57",
+      "price_str": "$0.02"
     },
     {
       "accession": "0001185185-26-004971",
@@ -2941,11 +2981,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1871638/000187163826000073/",
       "sent_at": "2026-10-21T07:12:55.863259-04:00",
       "sent_date": "2026-10-21",
-      "current_price": 0.083,
-      "price_asof": "2026-12-16T12:14:04.252460+00:00",
+      "current_price": 0.2528,
+      "price_asof": "2026-12-16T15:24:11.012751+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.83\u20132.91",
-      "price_str": "$0.08"
+      "post_split": "$2.53\u20138.85",
+      "price_str": "$0.25"
     },
     {
       "accession": "0001213900-26-110831",
@@ -2981,10 +3021,10 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1716166/000149315226047606/",
       "sent_at": "2026-10-20T07:13:44.728377-04:00",
       "sent_date": "2026-10-20",
-      "current_price": 0.015,
-      "price_asof": "2026-12-16T12:14:04.357024+00:00",
+      "current_price": 0.013,
+      "price_asof": "2026-12-16T15:24:11.117990+00:00",
       "status": "pending_tbd",
-      "post_split": "$0.30\u20130.60",
+      "post_split": "$0.26\u20130.52",
       "price_str": "$0.01"
     },
     {
@@ -3021,11 +3061,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1819142/000181914226000051/",
       "sent_at": "2026-10-19T07:18:40.693631-04:00",
       "sent_date": "2026-10-19",
-      "current_price": 0.359,
-      "price_asof": "2026-12-16T12:14:04.463987+00:00",
+      "current_price": 0.4143,
+      "price_asof": "2026-12-16T15:24:11.242334+00:00",
       "status": "pending_tbd",
-      "post_split": "$1.79\u20137.18",
-      "price_str": "$0.36"
+      "post_split": "$2.07\u20138.29",
+      "price_str": "$0.41"
     },
     {
       "accession": "0001493152-26-047241",
@@ -4161,11 +4201,11 @@
       "edgar_url": "https://www.sec.gov/Archives/edgar/data/1938865/000121390026097196/",
       "sent_at": "2026-09-04T07:10:13.304131-04:00",
       "sent_date": "2026-09-04",
-      "current_price": 0.554,
-      "price_asof": "2026-12-16T12:14:04.574950+00:00",
+      "current_price": 0.3684,
+      "price_asof": "2026-12-16T15:24:11.346138+00:00",
       "status": "upcoming",
-      "post_split": "$27.70",
-      "price_str": "$0.55"
+      "post_split": "$18.42",
+      "price_str": "$0.37"
     },
     {
       "accession": "0001213900-26-096959",
@@ -4606,26 +4646,6 @@
       "status": "aged",
       "post_split": "$8.90",
       "price_str": "$0.89"
-    },
-    {
-      "accession": "0001213900-26-093515",
-      "ticker": "ZNB",
-      "score": "PREBUY",
-      "ratio_raw": "1-for-8",
-      "ratio": "1:8",
-      "effective_date": "2026-07-27",
-      "eff_iso": "2026-07-27",
-      "days_to_eff": -142,
-      "treatment": "round_up",
-      "transfer_agent": "Transhare",
-      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1747661/000121390026093515/",
-      "sent_at": "2026-08-26T07:10:06.864934-04:00",
-      "sent_date": "2026-08-26",
-      "current_price": null,
-      "price_asof": null,
-      "status": "aged",
-      "post_split": "\u2014",
-      "price_str": "\u2014"
     },
     {
       "accession": "0001493152-26-040070",
